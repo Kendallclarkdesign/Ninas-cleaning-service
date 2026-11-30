@@ -11,7 +11,7 @@ const BLOG_HREF = IN_BLOG ? './' : (IN_LOCATIONS ? '../blog/' : 'blog/');
 const NAV_HTML = `
 <nav class="site-nav">
   <div class="nav-inner">
-    <a href="${BASE}index.html" class="nav-logo" data-page="home">
+    <a href="${BASE || './'}" class="nav-logo" data-page="home">
       <img src="${BASE}images/logo-badge.png" alt="" width="44" height="33">
       <span class="nav-logo-text">Nina's Cleaning Service</span>
     </a>
@@ -36,7 +36,7 @@ const NAV_HTML = `
   </a>
 </div>
 <div class="mobile-menu">
-  <a href="${BASE}index.html" data-page="home">Home</a>
+  <a href="${BASE || './'}" data-page="home">Home</a>
   <a href="${BASE}services.html" data-page="services">Services</a>
   <a href="${BASE}about.html" data-page="about">About</a>
   <a href="${BASE}reviews.html" data-page="reviews">Reviews</a>
@@ -64,7 +64,7 @@ const FOOTER_HTML = `
       <div class="footer-col">
         <div class="footer-col-title">Pages</div>
         <ul>
-          <li><a href="${BASE}index.html">Home</a></li>
+          <li><a href="${BASE || './'}">Home</a></li>
           <li><a href="${BASE}services.html">Services</a></li>
           <li><a href="${BASE}about.html">About Nina</a></li>
           <li><a href="${BASE}reviews.html">Reviews</a></li>

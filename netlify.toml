@@ -1,0 +1,6 @@
+# Keep links exactly as written in the source.
+# With Pretty URLs on, Netlify rewrote book.html to /book at publish time,
+# and _redirects sent /book back to /book.html, so every internal link
+# bounced through a 301 (Search Console: "Page with redirect").
+[build.processing.html]
+  pretty_urls = false
